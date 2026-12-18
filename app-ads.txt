@@ -164,3 +164,5 @@ xandr.com, 17779, RESELLER
 xandr.com, 7353, RESELLER
 zetaglobal.net, 525, RESELLER
 zmaticoo.com, 5135195, RESELLER
+# Meta Audience Network (18.12.2026)
+facebook.com, 1616975893451705, RESELLER, c3e20eee3f780d68
